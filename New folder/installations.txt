@@ -1,0 +1,13 @@
+dotnet build
+# Install EF tools globally (if not already installed)
+dotnet tool install --global dotnet-ef
+
+# Create the database and tables
+dotnet ef database update --project EmployeeManagement.API
+dotnet run --project EmployeeManagement.API
+
+
+CHECK:
+dotnet --version
+
+sqllocaldb info

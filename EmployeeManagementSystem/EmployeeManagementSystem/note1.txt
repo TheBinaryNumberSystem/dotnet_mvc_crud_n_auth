@@ -1,0 +1,211 @@
+Yes, exactly. 👍
+
+Now that the project is running, the next real development step is:
+
+## Step 1: Create Employee Model
+
+We'll create an `Employee` class inside:
+
+```text
+Models/
+```
+
+This class will represent:
+
+```text
+Employee
+--------
+Id
+Name
+Email
+Department
+Salary
+```
+
+Think of it as:
+
+```text
+Java Class
+      =
+C# Model
+      =
+Database Table
+```
+
+Later:
+
+```text
+Employee.cs
+      ↓
+Entity Framework Migration
+      ↓
+SQL Server Table
+```
+
+---
+
+## Why are we creating the Model first?
+
+Because in MVC:
+
+```text
+Model
+ ↓
+Database
+ ↓
+Controller
+ ↓
+View
+```
+
+Everything revolves around the model.
+
+The model defines:
+
+* What data exists
+* What columns exist
+* What data types exist
+
+---
+
+## Our Roadmap From Here
+
+### Step 1 (Next)
+
+Create:
+
+```text
+Models/Employee.cs
+```
+
+---
+
+### Step 2
+
+Install Entity Framework Core packages.
+
+This will allow ASP.NET to communicate with SQL Server.
+
+---
+
+### Step 3
+
+Create:
+
+```text
+Data/ApplicationDbContext.cs
+```
+
+This is the bridge between:
+
+```text
+ASP.NET
+↕
+SQL Server
+```
+
+---
+
+### Step 4
+
+Add SQL Server connection string in:
+
+```text
+appsettings.json
+```
+
+---
+
+### Step 5
+
+Register DbContext inside:
+
+```text
+Program.cs
+```
+
+---
+
+### Step 6
+
+Create Migration
+
+```text
+Add-Migration InitialCreate
+```
+
+---
+
+### Step 7
+
+Update Database
+
+```text
+Update-Database
+```
+
+Result:
+
+```text
+Employee Table
+```
+
+appears in SQL Server.
+
+---
+
+### Step 8
+
+Create Employee Controller
+
+---
+
+### Step 9
+
+Create CRUD Views
+
+```text
+Index
+Create
+Edit
+Delete
+```
+
+---
+
+### Step 10
+
+Test Complete CRUD
+
+```text
+Create Employee
+Read Employees
+Update Employee
+Delete Employee
+```
+
+---
+
+One thing I'd like you to do before creating the model:
+
+Open these files and spend 5 minutes reading them:
+
+```text
+Program.cs
+Controllers/HomeController.cs
+Views/Home/Index.cshtml
+```
+
+You don't need to understand every line. Just get a rough idea of:
+
+```text
+Request
+ ↓
+Controller
+ ↓
+View
+ ↓
+HTML Response
+```
+
+Once you've looked at those, we'll create `Employee.cs` and I'll explain every line of it so the MVC architecture starts making intuitive sense.

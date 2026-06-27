@@ -1,0 +1,29 @@
+# Visual Studio / Visual Studio Code
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vsscc
+*.vssscc
+
+# Build output
+**/bin/
+**/obj/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+
+# Publish output
+publish/
+
+# OS generated files
+.DS_Store
+Thumbs.db

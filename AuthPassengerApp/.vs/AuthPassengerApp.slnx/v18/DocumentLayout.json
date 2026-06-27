@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CRUD Apps\\AuthPassengerApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\folderstructure.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\folderstructure.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\viewmodels\\registerviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\viewmodels\\registerviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\building_guide.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\building_guide.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\viewmodels\\loginviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\viewmodels\\loginviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\authpassengerapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\authpassengerapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|e:\\crud apps\\authpassengerapp\\authpassengerapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BFA80D4-095C-8391-E1A2-19818B3AC052}|AuthPassengerApp\\AuthPassengerApp.csproj|solutionrelative:authpassengerapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "AuthPassengerApp\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAI4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T19:22:41.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AuthPassengerApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwFkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T17:52:52.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\Views\\Account\\Register.cshtml",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "AuthPassengerApp\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:32:41.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Program.cs",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\Program.cs",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Program.cs",
+              "RelativeToolTip": "AuthPassengerApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T16:47:44.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\Controllers\\DashboardController.cs",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "AuthPassengerApp\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T19:19:52.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FolderStructure.txt",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\FolderStructure.txt",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\FolderStructure.txt",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\FolderStructure.txt",
+              "RelativeToolTip": "AuthPassengerApp\\FolderStructure.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-06-21T18:01:20.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterViewModels.cs",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\ViewModels\\RegisterViewModels.cs",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\ViewModels\\RegisterViewModels.cs",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\ViewModels\\RegisterViewModels.cs",
+              "RelativeToolTip": "AuthPassengerApp\\ViewModels\\RegisterViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T16:32:58.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "building_guide.txt",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\building_guide.txt",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\building_guide.txt",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\building_guide.txt",
+              "RelativeToolTip": "AuthPassengerApp\\building_guide.txt",
+              "ViewState": "AgIAACgAAAAAAAAAAABBwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-06-21T11:30:14.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "AuthPassengerApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T18:12:37.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginViewModels.cs",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\ViewModels\\LoginViewModels.cs",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\ViewModels\\LoginViewModels.cs",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\ViewModels\\LoginViewModels.cs",
+              "RelativeToolTip": "AuthPassengerApp\\ViewModels\\LoginViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T16:33:06.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\Models\\User.cs",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Models\\User.cs",
+              "RelativeToolTip": "AuthPassengerApp\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T15:56:15.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\appsettings.json",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\appsettings.json",
+              "RelativeToolTip": "AuthPassengerApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-21T16:44:36.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthPassengerApp.csproj",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\AuthPassengerApp.csproj",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\AuthPassengerApp.csproj",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\AuthPassengerApp.csproj",
+              "RelativeToolTip": "AuthPassengerApp\\AuthPassengerApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-21T16:41:16.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AuthPassengerApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\CRUD Apps\\AuthPassengerApp\\AuthPassengerApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AuthPassengerApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T16:41:51.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

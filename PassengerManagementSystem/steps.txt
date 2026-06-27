@@ -1,0 +1,98 @@
+create a folder at your desktop
+
+dotnet --version
+  - if no version found, install sdk from .net download page
+  - if 10.0.xxx, then -
+  - run: dotnet new globaljson --sdk-version 8.0.xxx
+
+dotnet new mvc -n StudentCrudApp
+
+cd StudentCrudApp
+
+install packages:
+  - dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 8.0.17
+  - dotnet add package Microsoft.EntityFrameworkCore.Tools --version 8.0.17
+  - dotnet add package Microsoft.EntityFrameworkCore --version 8.0.17
+
+Or, by copying PackageReference in .csproj file and replacing names and version
+
+Verify versions:
+  - dotnet list package
+
+dotnet restore
+or, dotnet build
+
+create db model of the obj. like student, passenger etc.
+
+Create Data folder at root
+create ApplicationDbContext.cs inside Data
+
+Add ConnectionString in appsettings.json
+
+In Program.cs, register the db service
+
+dotnet tool install --global dotnet-ef --version 8.0.26
+dotnet ef --version
+
+stop the app: ctrl + c
+
+dotnet ef migrations add InitialCreate
+  
+dotnet ef database update
+
+check db table creation from ssms
+
+start server again:
+  - dotnet build
+  - dotnet run
+
+Create `PassengerController.cs` with `ApplicationDbContext` injection.
+  - Implement **Read** operation (`Index()`).
+  - Change `app.MapControllerRoute()` default controller from `Home` to `Passenger`.
+  - Create `Views/Passenger/Index.cshtml` to display passengers in a table.
+  - Insert some sample data using SSMS.
+  - Build and run the application.
+  - Verify passengers are displayed on the landing page.
+
+Create Operation
+  * Add **Create** button to the Index page.
+  * Create `Views/Passenger/Create.cshtml`.
+  * In `PassengerController`, add:
+
+    * `Create()` (GET) → returns the Create view.
+    * `Create(Passenger passenger)` (POST) → saves the record.
+  * Test at `/Passenger/Create`.
+  * Verify the new record in SSMS.
+
+Edit Operation
+  * Add **Edit** button to the Index page.
+  * Copy `Create.cshtml` → rename to `Edit.cshtml`.
+  * Modify the form (add hidden `Id` field, change heading/button text).
+  * In `PassengerController`, add:
+
+    * `Edit(int id)` (GET).
+    * `Edit(Passenger passenger)` (POST).
+  * Test Edit.
+  * Verify the updated record in SSMS.
+
+Delete Operation
+  * Replace the Delete link with a POST form.
+
+  * Add browser confirmation:
+
+    ```html
+    onsubmit="return confirm('Are you sure?');"
+    ```
+
+  * In `PassengerController`, add:
+
+    * `Delete(int id)` (POST).
+
+  * Test Delete.
+
+  * Verify deletion in SSMS.
+
+
+
+
+

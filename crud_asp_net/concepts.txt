@@ -1,0 +1,17 @@
+// "Step-3": "Adding connection string to appsettings.json file",
+
+
+/*
+When you run:
+
+dotnet ef migrations add InitialCreate
+dotnet ef database update
+
+EF Core will create:
+
+Database: EmployeeDb (this EmployeeDb is coming from appsettings.json)
+
+and inside it:
+
+Table: Employees (this Employee is coming from AppDbContext.cs)
+*/

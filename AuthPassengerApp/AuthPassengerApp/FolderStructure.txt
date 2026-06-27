@@ -1,0 +1,20 @@
+﻿Controllers/
+│
+├── AccountController.cs
+├── AdminController.cs
+└── PassengerController.cs
+
+Views/
+│
+├── Account/
+│   ├── Login.cshtml
+│   └── Register.cshtml
+│
+├── Admin/
+│   └── Index.cshtml
+│
+├── Passenger/
+│   └── Index.cshtml
+│
+└── Shared/
+    └── _Layout.cshtml

@@ -1,0 +1,229 @@
+﻿# Phase 1 — Project Setup
+
+### Step 1
+Create ASP.NET Core MVC (.NET 8) project in Visual Studio.
+
+### Step 2
+Install required packages (EntityFrameworkCore) for:
+
+* EntityFrameworkCore
+* SqlServer
+* Tools
+
+### Step 3
+Create `User` model.
+Create ViewModels/LoginViewModel.cs and ViewModels/RegisterViewModel.cs for login and registration ui view.
+
+### Step 4
+Create Data/`ApplicationDbContext`.
+
+### Step 5
+Create database connection in `appsettings.json`.
+
+### Step 6
+Register `ApplicationDbContext` service in `Program.cs` with SQL Server provider.
+
+### Step 7
+Create database and Users table using EF Core migration.
+1. Add-Migration InitialCreate
+2. Update-Database 
+commands in Package Manager Console.
+
+---
+
+# Phase 2 — Initial Database Data
+
+### Step 8
+Insert a few users manually into SQL Server.
+
+Example:
+
+| Name          | Email                                   | Password | Role      |
+| ------------- | --------------------------------------- | -------- | --------- |
+| Admin User    | [admin@test.com](mailto:admin@test.com) | admin123 | Admin     |
+| Passenger One | [pass1@test.com](mailto:pass1@test.com) | pass123  | Passenger |
+| Passenger Two | [pass2@test.com](mailto:pass2@test.com) | pass123  | Passenger |
+
+(No hashing yet.)
+
+---
+
+# Phase 3 — UI First
+
+### Step 9
+Create Acc controller
+Controllers/...
+just create AccountController with Get View() for Login and Register with db's hardcoded data.
+
+
+### Step 10
+Create Registration page UI only.
+Create Login page UI.
+After login page
+Views/...
+
+
+
+
+# Phase 4 — Authentication
+
+### Step 10
+
+Configure Cookie Authentication in `Program.cs`.
+
+### Step 11
+
+Set Login page as the default page when application starts.
+
+Meaning:
+
+```
+/
+```
+
+opens Login page automatically.
+
+### Step 12
+
+Create `AccountController`.
+
+Actions:
+
+* Login (GET)
+* Login (POST)
+* Logout
+
+### Step 13
+
+Implement Login logic.
+
+Flow:
+
+1. User enters email/password.
+2. Check database.
+3. If user exists:
+
+   * Create authentication cookie.
+   * Store role claim.
+4. Redirect based on role.
+
+---
+
+# Phase 5 — Role Based Pages
+
+### Step 14
+
+Create Admin page.
+
+Contents:
+
+```
+ADMIN
+Logout Button
+```
+
+### Step 15
+
+Create Passenger page.
+
+Contents:
+
+```
+PASSENGER
+Logout Button
+```
+
+### Step 16
+
+Protect Admin page using role authorization.
+
+Only Admin can access.
+
+### Step 17
+
+Protect Passenger page using role authorization.
+
+Only Passenger can access.
+
+### Step 18
+
+Implement role-based redirection after login.
+
+* Admin → Admin page
+* Passenger → Passenger page
+
+---
+
+# Phase 6 — Logout
+
+### Step 19
+
+Add Logout button on both pages.
+
+### Step 20
+
+Before logout, show browser confirmation:
+
+```
+Are you sure?
+```
+
+### Step 21
+
+If user clicks:
+
+* OK → Logout
+* Cancel → Stay on page
+
+### Step 22
+
+Clear authentication cookie.
+
+### Step 23
+
+Redirect to Login page.
+
+---
+
+# Phase 7 — Security Improvements (Later)
+
+### Step 24
+
+Create registration functionality.
+
+### Step 25
+
+Hash passwords before storing.
+
+### Step 26
+
+Verify hashed passwords during login.
+
+### Step 27
+
+Add validations.
+
+### Step 28
+
+Add forgot password functionality (optional).
+
+---
+
+### Recommended Order
+
+1. Create MVC project
+2. Create User model
+3. Create DbContext
+4. Configure SQL Server
+5. Create database
+6. Insert test users
+7. Build Login UI
+8. Configure Cookie Authentication
+9. Implement Login
+10. Implement Role Authorization
+11. Create Admin/Passenger pages
+12. Implement Logout confirmation
+13. Add Registration
+14. Add Password Hashing
+
+This sequence will minimize rework and closely matches how such applications are typically built in production.

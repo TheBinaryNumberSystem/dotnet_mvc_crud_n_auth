@@ -1,0 +1,39 @@
+create user model
+
+add DbSet<User> in ApplicationDbContext 
+
+From:
+  - Tools
+    → NuGet Package Manager
+        → Package Manager Console 
+          Add-Migration AddUsersTable
+  Or, dotnet ef migrations add AddUsersTable
+  - Update-Database
+  Or, dotnet ef database update
+
+Verify db table creations in ssms
+
+In program.cs, 
+  - add AspNetCore.Authentication and Auth cookies
+  - register service for AddAuthentication
+  - after app.UseRouting(); :
+      add: 
+        - app.UseAuthentication();
+        - app.UseAuthorization();
+  - in MapController's pattern link controller & login Page
+                                      as default routing 
+
+Create Views/Account/Login.cshtml
+
+create AccountController.cs with just login Views
+
+create ViewModels/registerViewModels.cs 
+
+create Views/Account/register.cshtml 
+
+In AccountController add reg get & post
+
+install bcrypt:
+  - dotnet add package BCrypt.Net-Next
+
+rebuild & test

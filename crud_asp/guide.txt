@@ -1,0 +1,384 @@
+Great. Since your goal is to prepare for the NIT Rourkela skill test, I'd recommend building the application exactly as you might build it during the exam.
+
+## Phase 1: Environment Setup
+
+### Step 1: Install Required Software
+
+Ensure you have:
+
+* .NET 8 SDK
+* Visual Studio Community 2022 (recommended for MVC development)
+* SQL Server Express or Developer Edition
+* SQL Server Management Studio (SSMS)
+
+Verify:
+
+* .NET runs correctly
+* SQL Server service is running
+* You can connect to SQL Server from SSMS
+
+---
+
+## Phase 2: Create the Project
+
+### Step 2: Create a New ASP.NET Core MVC Project
+
+Create a project using:
+
+* ASP.NET Core Web App (Model-View-Controller)
+* .NET 8
+* Authentication: None
+
+At this point, simply run the project and understand:
+
+* What is `Program.cs`
+* What are Controllers
+* What are Views
+* What are Models
+* What is `wwwroot`
+
+Explore the folders before writing any code.
+
+---
+
+## Phase 3: Understand MVC
+
+### Step 3: Learn the Request Flow
+
+Understand how:
+
+```text
+Browser
+  ↓
+Controller
+  ↓
+Model
+  ↓
+View
+  ↓
+Browser
+```
+
+works.
+
+Be able to answer:
+
+* What is a Model?
+* What is a View?
+* What is a Controller?
+* Why MVC is used?
+
+This is a common interview question.
+
+---
+
+## Phase 4: Database Design
+
+### Step 4: Design the Employee Table
+
+Decide fields such as:
+
+```text
+Id
+Name
+Email
+Department
+Salary
+```
+
+Before touching code, think about:
+
+* Data types
+* Required fields
+* Primary key
+
+Create the table structure on paper.
+
+---
+
+## Phase 5: Connect Database
+
+### Step 5: Create Database in SQL Server
+
+Using SSMS:
+
+* Create a database
+* Verify connection
+* Note server name
+* Note authentication method
+
+Don't create tables manually if you plan to use Entity Framework migrations.
+
+---
+
+## Phase 6: Entity Framework Core
+
+### Step 6: Learn EF Core Concepts
+
+Understand:
+
+### Entity
+
+Represents a table.
+
+### DbContext
+
+Represents database connection and tables.
+
+### Migration
+
+Creates database schema from your models.
+
+### Update Database
+
+Applies migrations to SQL Server.
+
+Focus on understanding the workflow first.
+
+---
+
+## Phase 7: Create Model
+
+### Step 7: Create Employee Model
+
+Create the model class.
+
+This becomes your database table.
+
+Understand:
+
+```text
+Model
+↓
+Migration
+↓
+SQL Table
+```
+
+---
+
+## Phase 8: Configure Database Connection
+
+### Step 8: Add Connection String
+
+Configure:
+
+```text
+Application
+↓
+Connection String
+↓
+SQL Server
+```
+
+Understand where connection strings are stored and why.
+
+---
+
+## Phase 9: Create DbContext
+
+### Step 9: Add ApplicationDbContext
+
+This will:
+
+* Manage database operations
+* Track entities
+* Execute queries
+
+Understand its purpose before moving on.
+
+---
+
+## Phase 10: Create Migration
+
+### Step 10: Generate First Migration
+
+Observe:
+
+```text
+Model
+↓
+Migration File
+↓
+Database Table
+```
+
+Check SQL Server afterward to verify table creation.
+
+---
+
+## Phase 11: Build Read Functionality
+
+### Step 11: Display Employees
+
+Create:
+
+```text
+Controller
+↓
+Get Employee Data
+↓
+Pass To View
+↓
+Display Table
+```
+
+This helps understand the Controller → View flow.
+
+---
+
+## Phase 12: Build Create Functionality
+
+### Step 12: Add Employee
+
+Implement:
+
+```text
+Form
+↓
+Submit
+↓
+Controller
+↓
+Database
+```
+
+Verify record insertion in SQL Server.
+
+---
+
+## Phase 13: Build Edit Functionality
+
+### Step 13: Update Employee
+
+Implement:
+
+```text
+Load Existing Employee
+↓
+Edit Form
+↓
+Save Changes
+↓
+Database Update
+```
+
+Verify changes in SQL Server.
+
+---
+
+## Phase 14: Build Delete Functionality
+
+### Step 14: Delete Employee
+
+Implement:
+
+```text
+Select Employee
+↓
+Delete
+↓
+Database Remove
+```
+
+Verify deletion in SQL Server.
+
+---
+
+## Phase 15: Add Validation
+
+### Step 15: Validate Inputs
+
+Examples:
+
+* Name required
+* Email required
+* Salary must be positive
+
+Understand both:
+
+* Client-side validation
+* Server-side validation
+
+---
+
+## Phase 16: Improve UI
+
+### Step 16: Add Bootstrap
+
+Make pages presentable:
+
+* Navigation
+* Tables
+* Forms
+* Buttons
+
+No fancy styling needed.
+
+---
+
+## Phase 17: Understand the Entire Flow
+
+### Step 17: Trace One Operation
+
+For example:
+
+```text
+Create Employee
+
+User clicks Add
+↓
+Form opens
+↓
+User enters data
+↓
+Controller receives data
+↓
+DbContext saves data
+↓
+SQL Server stores record
+↓
+Redirect to Employee List
+↓
+View displays updated data
+```
+
+You should be able to explain this confidently.
+
+---
+
+## Phase 18: Rebuild From Scratch
+
+This is the most important step.
+
+After finishing:
+
+1. Delete the project.
+2. Create a fresh project.
+3. Build the same Employee Management System again.
+
+If you can rebuild it from memory in under 2–3 hours, you're approaching skill-test readiness.
+
+### Likely Exam Day Scenario
+
+They may say:
+
+> Build a Student Management System using ASP.NET Core MVC and SQL Server.
+
+You should then mentally translate:
+
+```text
+Employee
+→ Student
+
+Name
+→ Student Name
+
+Department
+→ Course
+
+Salary
+→ CGPA
+```
+
+The CRUD workflow remains exactly the same. Once you've mastered one complete MVC CRUD application, building similar ones during the test becomes much easier.

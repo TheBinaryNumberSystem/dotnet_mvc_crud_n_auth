@@ -1,0 +1,55 @@
+MERN to asp.net
+=================================
+models/Employee.js
+        ↓
+Models/Employee.cs
+
+mongoose.connect()
+        ↓
+Data/AppDbContext.cs
+
+.env
+        ↓
+appsettings.json
+
+package.json
+        ↓
+EmployeeManagement.API.csproj
+
+Prisma/Sequelize Migrations
+(or manual SQL scripts)
+        ↓
+Migrations/
+
+
+---------------------------------------------
+
+
+1. Create Model (Employee.cs)
+
+2. Add DbSet<Employee> to AppDbContext
+
+3. Configure SQL Server in appsettings.json
+
+4. Register DbContext in Program.cs
+
+5. Create Migration
+   dotnet ef migrations add InitialCreate
+
+6. Update Database
+   dotnet ef database update
+
+7. Build Controller APIs
+
+
+-----------------------------------------------
+
+
+API/
+├── Controllers/
+├── Models/
+├── Data/
+│   └── AppDbContext.cs
+├── Migrations/
+├── Program.cs
+└── appsettings.json
